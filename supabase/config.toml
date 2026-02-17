@@ -1,0 +1,4 @@
+project_id = "yhsssmtjlpatmwsvqllx"
+
+[functions.ayurveda-chat]
+verify_jwt = false
